@@ -1,0 +1,1196 @@
+/* =========================================================
+   The Grammar Folio — External Stylesheet
+   Editorial Workbook & Digital Notebook Aesthetic
+   ========================================================= */
+
+/* 1. CSS Custom Properties (Variables) */
+:root {
+  --bg-paper: #faf7f2;
+  --bg-tint: #f2ece1;
+  --bg-surface: #ffffff;
+  --text-primary: #1e242b;
+  --text-muted: #525a63;
+  --accent-terracotta: #b84a2e;
+  --accent-terracotta-dark: #923720;
+  --accent-forest: #244e3d;
+  --accent-forest-bg: #eef5f1;
+  --accent-error-bg: #fdf1ee;
+  --border-rule: #dcd3c4;
+  --border-strong: #1e242b;
+  --shadow-subtle: 0 2px 10px rgba(30, 36, 43, 0.05);
+  --font-serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --radius-sm: 3px;
+  --max-width: 1120px;
+}
+
+/* 2. Base Reset & Typography */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-paper);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  color: var(--text-primary);
+  line-height: 1.25;
+  margin-top: 0;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  letter-spacing: -0.015em;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+  margin-bottom: 0.75rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--accent-terracotta-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--text-primary);
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
+  background-color: var(--bg-tint);
+  padding: 0.12rem 0.35rem;
+  border-radius: var(--radius-sm);
+}
+
+/* Screen-reader utility class */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* 3. Layout Containers */
+.container {
+  width: min(92%, var(--max-width));
+  margin: 0 auto;
+}
+
+.narrow-container {
+  max-width: 820px;
+}
+
+.section-band {
+  padding: 3.5rem 0;
+  border-bottom: 1px solid var(--border-rule);
+}
+
+.section-tinted {
+  background-color: var(--bg-tint);
+}
+
+.section-header {
+  margin-bottom: 2rem;
+  max-width: 680px;
+}
+
+.section-kicker,
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-terracotta);
+  margin-bottom: 0.5rem;
+}
+
+.section-intro,
+.page-lead {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+/* 4. Header & Navigation (Flexbox) */
+.site-header {
+  background-color: var(--bg-paper);
+  border-top: 4px solid var(--accent-terracotta);
+  border-bottom: 1px solid var(--border-rule);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.9rem 0;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.15;
+}
+
+.brand-subtitle {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.96rem;
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.main-nav a:hover {
+  color: var(--accent-terracotta);
+}
+
+.main-nav a.active {
+  color: var(--accent-terracotta);
+  border-bottom-color: var(--accent-terracotta);
+}
+
+.menu-toggle {
+  display: none;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.42rem 0.85rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.menu-toggle:hover {
+  background-color: var(--bg-tint);
+}
+
+/* 5. Buttons */
+.btn {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-decoration: none;
+  padding: 0.7rem 1.35rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-terracotta);
+  color: #ffffff;
+  border-color: var(--accent-terracotta);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-terracotta-dark);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: var(--text-primary);
+  color: #ffffff;
+  border-color: var(--text-primary);
+}
+
+.btn-secondary:hover {
+  background-color: #323b46;
+  color: #ffffff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.btn-outline:hover {
+  background-color: var(--bg-tint);
+  color: var(--text-primary);
+}
+
+.btn-small {
+  padding: 0.42rem 0.85rem;
+  font-size: 0.88rem;
+}
+
+/* 6. Homepage Hero & Page Banners */
+.hero-section {
+  padding: 3.75rem 0 3.5rem;
+  border-bottom: 1px solid var(--border-rule);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2.75rem;
+  align-items: center;
+}
+
+.hero-lead {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 560px;
+  margin-bottom: 1.65rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.hero-note {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-rule);
+  padding-top: 0.85rem;
+  max-width: 480px;
+}
+
+.hero-figure {
+  margin: 0;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-rule);
+  padding: 0.85rem;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-subtle);
+}
+
+.hero-figure figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.page-banner {
+  padding: 2.75rem 0 2.25rem;
+  background-color: var(--bg-tint);
+  border-bottom: 1px solid var(--border-rule);
+}
+
+.page-banner .page-lead {
+  max-width: 720px;
+}
+
+/* 7. Homepage Syllabus Index & Split Editorial */
+.syllabus-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem 2.25rem;
+}
+
+.syllabus-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--border-rule);
+}
+
+.item-index {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--accent-terracotta);
+  min-width: 2rem;
+  line-height: 1.3;
+}
+
+.item-body h3 {
+  margin-bottom: 0.3rem;
+}
+
+.item-body h3 a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.item-body h3 a:hover {
+  color: var(--accent-terracotta);
+  text-decoration: underline;
+}
+
+.item-body p {
+  margin-bottom: 0;
+  color: var(--text-muted);
+  font-size: 0.97rem;
+}
+
+.syllabus-cta .item-index {
+  color: var(--accent-forest);
+}
+
+.split-editorial {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.facts-column {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-rule);
+  border-left: 4px solid var(--accent-forest);
+  padding: 1.75rem;
+  border-radius: var(--radius-sm);
+}
+
+.facts-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.facts-list li {
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--border-rule);
+  font-size: 0.97rem;
+}
+
+.facts-list li:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.facts-list strong {
+  display: block;
+  color: var(--accent-forest);
+  margin-bottom: 0.15rem;
+}
+
+.roadmap-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.roadmap-list li {
+  padding: 1rem 0;
+  border-top: 1px solid var(--border-rule);
+}
+
+.roadmap-step-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.3rem;
+}
+
+.step-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-terracotta);
+}
+
+.roadmap-list p {
+  margin-bottom: 0;
+  color: var(--text-muted);
+}
+
+/* 8. Lessons Page Layout */
+.lessons-layout {
+  display: grid;
+  grid-template-columns: 245px 1fr;
+  gap: 2.75rem;
+  padding: 3rem 0 4rem;
+  align-items: start;
+}
+
+.topic-sidebar {
+  position: sticky;
+  top: 5.5rem;
+}
+
+.topic-index-nav {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-rule);
+  padding: 1.35rem;
+  border-radius: var(--radius-sm);
+}
+
+.topic-index-nav h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-family: var(--font-sans);
+  border-bottom: 1px solid var(--border-rule);
+  padding-bottom: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+
+.topic-index-nav ol {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.topic-index-nav li {
+  margin-bottom: 0.5rem;
+  font-size: 0.94rem;
+}
+
+.topic-index-nav a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.topic-index-nav a:hover {
+  color: var(--accent-terracotta);
+  text-decoration: underline;
+}
+
+.lesson-article {
+  padding-bottom: 2.5rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border-rule);
+  scroll-margin-top: 5.5rem;
+}
+
+.lesson-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.85rem;
+  margin-bottom: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.lesson-number {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-terracotta);
+}
+
+.lesson-header h2 {
+  margin-bottom: 0;
+}
+
+.definition-box {
+  background-color: var(--bg-surface);
+  border-left: 3px solid var(--text-primary);
+  padding: 0.9rem 1.15rem;
+  margin-bottom: 1.25rem;
+}
+
+.rule-list,
+.example-list,
+.ruled-list {
+  padding-left: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.rule-list li,
+.example-list li {
+  margin-bottom: 0.45rem;
+}
+
+.ruled-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.ruled-list li {
+  padding: 0.65rem 0;
+  border-top: 1px solid var(--border-rule);
+}
+
+.mistake-callout {
+  background-color: var(--bg-tint);
+  border: 1px solid var(--border-rule);
+  border-left: 4px solid var(--accent-terracotta);
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-sm);
+}
+
+.mistake-callout h4 {
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-terracotta-dark);
+  margin-bottom: 0.45rem;
+}
+
+.mistake-callout p:last-child {
+  margin-bottom: 0;
+}
+
+.label-wrong {
+  font-weight: 700;
+  color: var(--accent-terracotta-dark);
+}
+
+.label-right {
+  font-weight: 700;
+  color: var(--accent-forest);
+}
+
+/* 9. XML Integration Section */
+.xml-section {
+  scroll-margin-top: 5.5rem;
+  padding-top: 0.5rem;
+}
+
+#feedback-section {
+  scroll-margin-top: 5.5rem;
+}
+
+.xml-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  flex-wrap: wrap;
+}
+
+.xml-controls label {
+  font-weight: 600;
+}
+
+.xml-controls select {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+}
+
+.xml-topics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.xml-topic-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-rule);
+  padding: 1.25rem;
+  border-radius: var(--radius-sm);
+}
+
+.xml-topic-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.difficulty-badge {
+  background-color: var(--bg-tint);
+  color: var(--text-primary);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+/* 10. Examples Page — Comparisons & Tables */
+.comparison-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.comparison-item {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-rule);
+  border-left: 4px solid var(--accent-terracotta);
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-subtle);
+}
+
+.comparison-item[data-state="correct"] {
+  border-left-color: var(--accent-forest);
+}
+
+.comparison-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.topic-tag {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.sentence-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: var(--radius-sm);
+}
+
+.badge-incorrect {
+  background-color: var(--accent-error-bg);
+  color: var(--accent-terracotta-dark);
+}
+
+.badge-correct {
+  background-color: var(--accent-forest-bg);
+  color: var(--accent-forest);
+}
+
+.comparison-sentence {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  margin-bottom: 1rem;
+}
+
+.comparison-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.comparison-explanation {
+  margin-top: 1rem;
+  margin-bottom: 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-rule);
+  color: var(--text-muted);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-rule);
+  border-radius: var(--radius-sm);
+}
+
+.editorial-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 580px;
+}
+
+.editorial-table caption {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  text-align: left;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border-rule);
+  background-color: var(--bg-paper);
+}
+
+.editorial-table th,
+.editorial-table td {
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid var(--border-rule);
+  vertical-align: top;
+}
+
+.editorial-table thead th {
+  background-color: var(--text-primary);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.03em;
+}
+
+.editorial-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.editorial-table tbody tr:nth-child(even) {
+  background-color: #fcfaf6;
+}
+
+.glossary-pairs {
+  margin: 0;
+}
+
+.glossary-pairs dt {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  margin-top: 0.9rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--border-rule);
+}
+
+.glossary-pairs dt:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.glossary-pairs dd {
+  margin: 0.25rem 0 0;
+  color: var(--text-muted);
+}
+
+/* 11. Practice & Quiz Forms */
+.workbook-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.exercise-group {
+  border: 1px solid var(--border-rule);
+  background-color: var(--bg-surface);
+  padding: 1.65rem;
+  border-radius: var(--radius-sm);
+  margin: 0;
+}
+
+.exercise-group legend {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 0 0.5rem;
+}
+
+.group-instructions {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+}
+
+.question-block,
+.quiz-question {
+  padding: 1.15rem 1.25rem;
+  border: 1px solid var(--border-rule);
+  background-color: var(--bg-paper);
+  border-radius: var(--radius-sm);
+  margin-bottom: 1rem;
+}
+
+.question-block:last-child {
+  margin-bottom: 0;
+}
+
+.quiz-question {
+  background-color: var(--bg-surface);
+  margin-bottom: 0;
+  padding: 1.4rem 1.5rem;
+}
+
+.question-prompt {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.q-num {
+  font-family: var(--font-serif);
+  color: var(--accent-terracotta);
+  margin-right: 0.35rem;
+}
+
+.inline-blank {
+  border: none;
+  border-bottom: 2px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  padding: 0.22rem 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  width: 145px;
+  margin: 0 0.25rem;
+}
+
+.inline-blank:focus {
+  outline: 2px solid var(--accent-terracotta);
+  outline-offset: 2px;
+}
+
+.question-block select,
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #bfb5a4;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.question-block select:focus,
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 2px solid var(--accent-terracotta);
+  border-color: var(--accent-terracotta);
+}
+
+.radio-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.radio-options label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  cursor: pointer;
+  padding: 0.3rem 0.4rem;
+  border-radius: var(--radius-sm);
+}
+
+.radio-options label:hover {
+  background-color: var(--bg-tint);
+}
+
+.radio-options input[type="radio"] {
+  margin-top: 0.35rem;
+  accent-color: var(--accent-terracotta);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+/* Validation, Feedback & Result Banners */
+.status-banner {
+  padding: 0.95rem 1.15rem;
+  border: 1px solid var(--border-rule);
+  border-left: 4px solid var(--text-primary);
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.25rem;
+}
+
+.status-success {
+  border-left-color: var(--accent-forest);
+  background-color: var(--accent-forest-bg);
+  color: var(--accent-forest);
+}
+
+.status-error {
+  border-left-color: var(--accent-terracotta);
+  background-color: var(--accent-error-bg);
+  color: var(--accent-terracotta-dark);
+}
+
+.result-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-left: 5px solid var(--accent-forest);
+  padding: 1.5rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.75rem;
+}
+
+.score-highlight {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--accent-forest);
+  margin-bottom: 0.4rem;
+}
+
+.question-feedback,
+.quiz-answer-review {
+  margin-top: 0.85rem;
+  margin-bottom: 0;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.94rem;
+}
+
+.is-correct {
+  border-color: var(--accent-forest);
+}
+
+.is-incorrect,
+.is-missing {
+  border-color: var(--accent-terracotta);
+}
+
+.feedback-correct {
+  background-color: var(--accent-forest-bg);
+  color: var(--accent-forest);
+}
+
+.feedback-incorrect {
+  background-color: var(--accent-error-bg);
+  color: var(--accent-terracotta-dark);
+}
+
+/* 12. About Page & Feedback Form */
+.resources-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.resource-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.resource-links-list li {
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--border-rule);
+}
+
+.resource-links-list li a {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.resource-links-list li span {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.xml-check-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-rule);
+  padding: 1.35rem;
+  border-radius: var(--radius-sm);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-field label {
+  font-weight: 600;
+}
+
+.required-mark {
+  color: var(--accent-terracotta);
+}
+
+.field-error {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--accent-terracotta-dark);
+  font-weight: 600;
+}
+
+/* 13. Footer */
+.site-footer {
+  background-color: var(--text-primary);
+  color: #e6dfd4;
+  padding: 3rem 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 2.25rem;
+}
+
+.footer-brand {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.6rem;
+}
+
+.footer-desc,
+.footer-meta p {
+  font-size: 0.94rem;
+  color: #c8c1b6;
+  margin-bottom: 0.45rem;
+}
+
+.site-footer h3 {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.4rem;
+}
+
+.site-footer a {
+  color: #e6dfd4;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* 14. Responsive Media Queries (Tablet & Mobile) */
+@media (max-width: 900px) {
+  .hero-grid,
+  .split-editorial,
+  .xml-topics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lessons-layout {
+    grid-template-columns: 205px 1fr;
+    gap: 2rem;
+  }
+
+  .syllabus-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .lessons-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .topic-sidebar {
+    position: static;
+  }
+  .menu-toggle {
+    display: inline-block;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+    border-top: 1px solid var(--border-rule);
+    padding-top: 0.75rem;
+  }
+
+  .main-nav.is-open {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+  }
+
+  .main-nav a {
+    display: block;
+    width: 100%;
+    padding: 0.35rem 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .inline-blank {
+    width: 120px;
+  }
+}
