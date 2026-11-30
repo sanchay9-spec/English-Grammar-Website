@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Grammar Folio — An editorial English grammar learning workbook with lessons, examples, practice exercises, XML reference data, and automatic quizzes.">
+  <title>The Grammar Folio | English Grammar Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/editorial-emblem.svg" alt="The Grammar Folio emblem" width="32" height="32">
+        <span class="brand-text">
+          <span class="brand-title">The Grammar Folio</span>
+          <span class="brand-subtitle">English Workbook &amp; Reference</span>
+        </span>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="examples.html">Examples</a></li>
+          <li><a href="practice.html">Practice</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">First-Year Academic Companion &middot; Edition I</p>
+          <h1>Make Every Word Count.</h1>
+          <p class="hero-lead">
+            A structured, distraction-free workbook for mastering English grammar. Explore clear rules, inspect side-by-side sentence comparisons, complete guided drills, and test your understanding with instant evaluation.
+          </p>
+          <div class="hero-actions">
+            <a href="lessons.html" class="btn btn-primary">Explore Grammar Lessons</a>
+            <a href="quiz.html" class="btn btn-secondary">Take the 10-Question Quiz</a>
+          </div>
+          <p class="hero-note">
+            Covers 7 core grammar topics &middot; 10 guided drills &middot; XML-powered quick reference
+          </p>
+        </div>
+
+        <figure class="hero-figure">
+          <img src="assets/images/syntax-diagram.svg" alt="Diagram breaking down a sentence into subject phrase, verb, and object" width="420" height="270">
+          <figcaption>Plate I: Every well-formed sentence relies on clear agreement between subject, verb, and modifier.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Main Grammar Categories Directory -->
+    <section class="section-band">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Curriculum Index</p>
+          <h2>Core Grammar Categories</h2>
+          <p class="section-intro">Seven foundational topics arranged in logical sequence from individual words to full sentence transformations.</p>
+        </div>
+
+        <ol class="syllabus-grid">
+          <li class="syllabus-item">
+            <span class="item-index">01</span>
+            <div class="item-body">
+              <h3><a href="lessons.html#parts-of-speech">Parts of Speech</a></h3>
+              <p>Understand how nouns, verbs, adjectives, adverbs, and connectors function together in a clause.</p>
+            </div>
+          </li>
+          <li class="syllabus-item">
+            <span class="item-index">02</span>
+            <div class="item-body">
+              <h3><a href="lessons.html#tenses">Tenses</a></h3>
+              <p>Express time accurately across past, present, and future forms without accidental tense shifts.</p>
+            </div>
+          </li>
+          <li class="syllabus-item">
+            <span class="item-index">03</span>
+            <div class="item-body">
+              <h3><a href="lessons.html#articles">Articles</a></h3>
+              <p>Choose confidently between <em>a</em>, <em>an</em>, <em>the</em>, and zero article based on sound and specificity.</p>
+            </div>
+          </li>
+          <li class="syllabus-item">
+            <span class="item-index">04</span>
+            <div class="item-body">
+              <h3><a href="lessons.html#prepositions">Prepositions</a></h3>
+              <p>Master time, place, and relational markers such as <em>at</em>, <em>on</em>, <em>in</em>, <em>between</em>, and <em>among</em>.</p>
+            </div>
+          </li>
+          <li class="syllabus-item">
+            <span class="item-index">05</span>
+            <div class="item-body">
+              <h3><a href="lessons.html#subject-verb-agreement">Subject-Verb Agreement</a></h3>
+              <p>Match singular and plural verbs correctly even when modifying phrases stand in between.</p>
+            </div>
+          </li>
+          <li class="syllabus-item">
+            <span class="item-index">06</span>
+            <div class="item-body">
+              <h3><a href="lessons.html#active-passive-voice">Active &amp; Passive Voice</a></h3>
+              <p>Shift focus cleanly between the doer and the receiver of an action across different tenses.</p>
+            </div>
+          </li>
+          <li class="syllabus-item">
+            <span class="item-index">07</span>
+            <div class="item-body">
+              <h3><a href="lessons.html#direct-indirect-speech">Direct &amp; Indirect Speech</a></h3>
+              <p>Report statements accurately by adjusting quotation marks, verb tenses, pronouns, and time words.</p>
+            </div>
+          </li>
+          <li class="syllabus-item syllabus-cta">
+            <span class="item-index">&rarr;</span>
+            <div class="item-body">
+              <h3><a href="examples.html">Sentence Comparison Lab</a></h3>
+              <p>Inspect common errors side by side with corrected sentences, transformation tables, and punctuation notes.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Grammar Facts & Learning Roadmap Split -->
+    <section class="section-band section-tinted">
+      <div class="container split-editorial">
+        <!-- Interesting Grammar Facts -->
+        <aside class="facts-column" aria-labelledby="facts-heading">
+          <p class="section-kicker">Margin Notes</p>
+          <h2 id="facts-heading">Interesting Grammar Facts</h2>
+          <ul class="facts-list">
+            <li>
+              <strong>Shortest complete sentence:</strong>
+              <span>&ldquo;I am.&rdquo; is widely cited as the shortest grammatically complete sentence in English, containing both a subject and a finite verb.</span>
+            </li>
+            <li>
+              <strong>Sound over spelling:</strong>
+              <span>We write <em>an hour</em> and <em>a university</em> because articles follow the opening sound of a word, not its first written letter.</span>
+            </li>
+            <li>
+              <strong>Why &ldquo;you&rdquo; takes &ldquo;are&rdquo;:</strong>
+              <span>Even when addressing one person, <em>you</em> pairs with plural verbs because it historically served as England&rsquo;s plural and formal pronoun.</span>
+            </li>
+            <li>
+              <strong>The comma that saves clarity:</strong>
+              <span>The Oxford comma before <em>and</em> in a list can prevent accidental ambiguity, separating items clearly for the reader.</span>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Learning Roadmap -->
+        <div class="roadmap-column">
+          <p class="section-kicker">Study Sequence</p>
+          <h2>Your Four-Step Learning Roadmap</h2>
+          <ol class="roadmap-list">
+            <li>
+              <div class="roadmap-step-header">
+                <span class="step-tag">Step 01</span>
+                <h3>Read the Core Rules</h3>
+              </div>
+              <p>Start in the <a href="lessons.html">Lessons</a> handbook to learn definitions, essential rules, and mistakes to watch out for.</p>
+            </li>
+            <li>
+              <div class="roadmap-step-header">
+                <span class="step-tag">Step 02</span>
+                <h3>Compare Real Sentences</h3>
+              </div>
+              <p>Visit <a href="examples.html">Examples</a> to toggle between flawed and corrected sentences and study tense transformation tables.</p>
+            </li>
+            <li>
+              <div class="roadmap-step-header">
+                <span class="step-tag">Step 03</span>
+                <h3>Complete Guided Practice</h3>
+              </div>
+              <p>Work through fill-in-the-blank, error-spotting, and multiple-choice drills on the <a href="practice.html">Practice</a> page with instant feedback.</p>
+            </li>
+            <li>
+              <div class="roadmap-step-header">
+                <span class="step-tag">Step 04</span>
+                <h3>Assess Your Mastery</h3>
+              </div>
+              <p>Take the 10-question assessment in <a href="quiz.html">Quiz</a> to get an automatic score breakdown and review explanations.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <p class="footer-brand">The Grammar Folio</p>
+        <p class="footer-desc">
+          An academic English grammar learning resource built with semantic HTML5, responsive CSS3, vanilla JavaScript, and structured XML.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Grammar Lessons</a></li>
+          <li><a href="examples.html">Examples &amp; Tables</a></li>
+          <li><a href="practice.html">Practice Exercises</a></li>
+          <li><a href="quiz.html">Interactive Quiz</a></li>
+          <li><a href="about.html">About &amp; Resources</a></li>
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <h3>Academic Info</h3>
+        <p><strong>Sanchay Verma</strong> &middot; B.Tech (CSBS), Year I</p>
+        <p>Centre for Computer Science &amp; Technology</p>
+        <p>Madhav Institute of Technology &amp; Science (MITS), Gwalior</p>
+        <p>Deemed University (Est. 1957) &middot; NAAC A++ &middot; Web Technology Assignment</p>
+        <p><a href="https://www.mitsgwalior.in" target="_blank" rel="noopener noreferrer">mitsgwalior.in</a> &middot; <a href="about.html#feedback-section">Send Feedback</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

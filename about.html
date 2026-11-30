@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About The Grammar Folio academic Web Technology project, curated English learning resources, XML verification, and student feedback form.">
+  <title>About &amp; Resources | The Grammar Folio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/editorial-emblem.svg" alt="The Grammar Folio emblem" width="32" height="32">
+        <span class="brand-text">
+          <span class="brand-title">The Grammar Folio</span>
+          <span class="brand-subtitle">English Workbook &amp; Reference</span>
+        </span>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="examples.html">Examples</a></li>
+          <li><a href="practice.html">Practice</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Colophon &amp; Project Overview</p>
+        <h1>About &amp; Learning Resources</h1>
+        <p class="page-lead">
+          Documentation of the academic purpose behind The Grammar Folio, recommended reference guides, XML data status, and a feedback form.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="container split-editorial">
+        <div>
+          <p class="section-kicker">Project Background</p>
+          <h2>Purpose of This Website</h2>
+          <p>
+            <strong>The Grammar Folio</strong> was created by <strong>Sanchay Verma</strong>, a first-year B.Tech student in <strong>Computer Science and Business Systems (CSBS)</strong> under the <strong>Centre for Computer Science &amp; Technology</strong> at <strong>Madhav Institute of Technology &amp; Science (MITS), Gwalior</strong> (est. 1957; Deemed-to-be-University under Distinct Category, NAAC A++ accredited; Race Course Road, Gole ka Mandir, Gwalior &ndash; 474005, M.P.), for the first-semester <strong>Web Technology</strong> assignment. Its goal is to demonstrate clean semantic HTML5, responsive CSS3 layout techniques, interactive vanilla JavaScript with DOM manipulation, and structured XML integration in an educational platform.
+          </p>
+
+          <h3>Why Learning Grammar Matters</h3>
+          <p>
+            Whether writing technical documentation, business proposals, or academic essays, strong grammar ensures your ideas are understood accurately on the first read. Mastering sentence structure, verb agreement, and punctuation reduces ambiguity and builds confidence in both spoken and written communication.
+          </p>
+
+          <h3>Key Website Features</h3>
+          <ul class="ruled-list">
+            <li><strong>Seven Guided Units:</strong> Concise definitions, rules, examples, and common mistakes with a quick jump index.</li>
+            <li><strong>Interactive Comparisons:</strong> Side-by-side sentence toggling and transformation tables.</li>
+            <li><strong>Three-Part Practice Workbook:</strong> Fill-in-the-blank, error identification, and multiple-choice drills.</li>
+            <li><strong>Automatic Quiz Evaluation:</strong> Ten-question assessment with instant scoring and answer review.</li>
+            <li><strong>XML Integration:</strong> Grammar summaries stored in <code>xml/grammar-data.xml</code> and checked for well-formedness via <code>DOMParser</code>.</li>
+          </ul>
+        </div>
+
+        <aside class="resources-aside">
+          <p class="section-kicker">Further Reading</p>
+          <h2>Useful Learning Resources</h2>
+          <ul class="resource-links-list">
+            <li>
+              <a href="https://owl.purdue.edu/owl/general_writing/grammar/index.html" target="_blank" rel="noopener noreferrer">Purdue Online Writing Lab (OWL)</a>
+              <span>Comprehensive university-level guides on grammar, mechanics, and academic writing.</span>
+            </li>
+            <li>
+              <a href="https://dictionary.cambridge.org/grammar/british-grammar/" target="_blank" rel="noopener noreferrer">Cambridge Dictionary Grammar Guide</a>
+              <span>Clear explanations of everyday English usage, tenses, and word order.</span>
+            </li>
+            <li>
+              <a href="https://www.merriam-webster.com/grammar" target="_blank" rel="noopener noreferrer">Merriam-Webster Usage Notes</a>
+              <span>Helpful articles on commonly confused words and punctuation conventions.</span>
+            </li>
+            <li>
+              <a href="https://learnenglish.britishcouncil.org/grammar" target="_blank" rel="noopener noreferrer">British Council LearnEnglish</a>
+              <span>Topic-by-topic grammar references and self-study explanations for learners.</span>
+            </li>
+          </ul>
+
+          <div class="xml-check-box">
+            <h3>XML Document Verification</h3>
+            <p>
+              This project stores structured topic data in <code>xml/grammar-data.xml</code>. Below is the live result from JavaScript&rsquo;s <code>DOMParser</code> check:
+            </p>
+            <div id="xml-status-message" class="status-banner" role="status" aria-live="polite">
+              Checking <code>xml/grammar-data.xml</code>...
+            </div>
+            <p><a href="lessons.html#xml-reference">View dynamically loaded XML reference &rarr;</a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Feedback Form Section -->
+    <section id="feedback-section" class="section-band section-tinted">
+      <div class="container narrow-container">
+        <div class="section-header">
+          <p class="section-kicker">Reader Correspondence</p>
+          <h2>Send Feedback</h2>
+          <p class="section-intro">
+            Have a suggestion for an extra grammar rule or noticed a typo? Share a brief note using the validated form below.
+          </p>
+        </div>
+
+        <div id="feedback-status" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+        <form id="feedback-form" class="workbook-form" novalidate>
+          <div class="form-field">
+            <label for="feedback-name">Full Name <span class="required-mark">*</span></label>
+            <input type="text" id="feedback-name" name="name" placeholder="e.g., Ananya Sharma" required>
+            <p id="name-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label for="feedback-email">Email Address <span class="required-mark">*</span></label>
+            <input type="email" id="feedback-email" name="email" placeholder="e.g., ananya@college.edu" required>
+            <p id="email-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label for="feedback-message">Feedback Message <span class="required-mark">*</span></label>
+            <textarea id="feedback-message" name="message" rows="5" placeholder="Write your feedback or suggestion here (minimum 10 characters)..." required></textarea>
+            <p id="message-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit Feedback</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <p class="footer-brand">The Grammar Folio</p>
+        <p class="footer-desc">
+          An academic English grammar learning resource built with semantic HTML5, responsive CSS3, vanilla JavaScript, and structured XML.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Grammar Lessons</a></li>
+          <li><a href="examples.html">Examples &amp; Tables</a></li>
+          <li><a href="practice.html">Practice Exercises</a></li>
+          <li><a href="quiz.html">Interactive Quiz</a></li>
+          <li><a href="about.html">About &amp; Resources</a></li>
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <h3>Academic Info</h3>
+        <p><strong>Sanchay Verma</strong> &middot; B.Tech (CSBS), Year I</p>
+        <p>Centre for Computer Science &amp; Technology</p>
+        <p>Madhav Institute of Technology &amp; Science (MITS), Gwalior</p>
+        <p>Deemed University (Est. 1957) &middot; NAAC A++ &middot; Web Technology Assignment</p>
+        <p><a href="https://www.mitsgwalior.in" target="_blank" rel="noopener noreferrer">mitsgwalior.in</a> &middot; <a href="about.html#feedback-section">Send Feedback</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

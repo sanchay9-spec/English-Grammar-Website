@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practice English grammar with fill-in-the-blank exercises, error identification drills, and multiple-choice questions with instant JavaScript evaluation.">
+  <title>Practice Exercises | The Grammar Folio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/editorial-emblem.svg" alt="The Grammar Folio emblem" width="32" height="32">
+        <span class="brand-text">
+          <span class="brand-title">The Grammar Folio</span>
+          <span class="brand-subtitle">English Workbook &amp; Reference</span>
+        </span>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="examples.html">Examples</a></li>
+          <li><a href="practice.html" class="active" aria-current="page">Practice</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Workbook Drills &middot; Three Exercise Formats</p>
+        <h1>Practice Exercises</h1>
+        <p class="page-lead">
+          Complete all ten exercises across the three sections below, then submit your answers for automatic scoring and rule-by-rule feedback.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="container narrow-container">
+        <div id="practice-validation-msg" class="status-banner status-error" role="alert" hidden></div>
+
+        <div id="practice-result-box" class="result-panel" role="region" aria-live="polite" hidden>
+          <h2>Exercise Results</h2>
+          <p id="practice-score-text" class="score-highlight"></p>
+          <p id="practice-feedback-summary"></p>
+        </div>
+
+        <form id="practice-form" class="workbook-form" novalidate>
+          <!-- Part A: Fill in the Blanks -->
+          <fieldset class="exercise-group">
+            <legend>Part A: Fill in the Blanks</legend>
+            <p class="group-instructions">Type the single best word in each blank.</p>
+
+            <div class="question-block" data-question-id="blank1">
+              <label for="blank1" class="question-prompt">
+                1. She waited <input type="text" id="blank1" name="blank1" class="inline-blank" placeholder="article" autocomplete="off" required> hour before the campus library opened.
+              </label>
+              <p class="question-feedback" hidden></p>
+            </div>
+
+            <div class="question-block" data-question-id="blank2">
+              <label for="blank2" class="question-prompt">
+                2. Neither the coordinator nor the students <input type="text" id="blank2" name="blank2" class="inline-blank" placeholder="was / were" autocomplete="off" required> late for the morning briefing.
+              </label>
+              <p class="question-feedback" hidden></p>
+            </div>
+
+            <div class="question-block" data-question-id="blank3">
+              <label for="blank3" class="question-prompt">
+                3. The Web Technology seminar begins <input type="text" id="blank3" name="blank3" class="inline-blank" placeholder="preposition" autocomplete="off" required> 9:30 a.m. sharp.
+              </label>
+              <p class="question-feedback" hidden></p>
+            </div>
+
+            <div class="question-block" data-question-id="blank4">
+              <label for="blank4" class="question-prompt">
+                4. By the time we reached Hall B, the guest lecture had already <input type="text" id="blank4" name="blank4" class="inline-blank" placeholder="past participle" autocomplete="off" required> (begin).
+              </label>
+              <p class="question-feedback" hidden></p>
+            </div>
+          </fieldset>
+
+          <!-- Part B: Identify the Grammatical Error -->
+          <fieldset class="exercise-group">
+            <legend>Part B: Identify the Grammatical Error</legend>
+            <p class="group-instructions">Each sentence is split into four segments. Select the segment that contains a grammatical mistake.</p>
+
+            <div class="question-block" data-question-id="error1">
+              <p class="question-prompt">
+                5. &ldquo;Each of the submitted essays (A) / were reviewed carefully (B) / by the editorial board (C) / yesterday afternoon (D).&rdquo;
+              </p>
+              <label for="error1" class="sr-only">Select erroneous segment for question 5</label>
+              <select id="error1" name="error1" required>
+                <option value="">-- Choose the incorrect segment --</option>
+                <option value="A">A: Each of the submitted essays</option>
+                <option value="B">B: were reviewed carefully</option>
+                <option value="C">C: by the editorial board</option>
+                <option value="D">D: yesterday afternoon</option>
+              </select>
+              <p class="question-feedback" hidden></p>
+            </div>
+
+            <div class="question-block" data-question-id="error2">
+              <p class="question-prompt">
+                6. &ldquo;Please distribute (A) / the final reading list (B) / between Rohan and I (C) / before Friday evening (D).&rdquo;
+              </p>
+              <label for="error2" class="sr-only">Select erroneous segment for question 6</label>
+              <select id="error2" name="error2" required>
+                <option value="">-- Choose the incorrect segment --</option>
+                <option value="A">A: Please distribute</option>
+                <option value="B">B: the final reading list</option>
+                <option value="C">C: between Rohan and I</option>
+                <option value="D">D: before Friday evening</option>
+              </select>
+              <p class="question-feedback" hidden></p>
+            </div>
+
+            <div class="question-block" data-question-id="error3">
+              <p class="question-prompt">
+                7. &ldquo;Neha has been (A) / practising English composition (B) / since three months (C) / in the writing lab (D).&rdquo;
+              </p>
+              <label for="error3" class="sr-only">Select erroneous segment for question 7</label>
+              <select id="error3" name="error3" required>
+                <option value="">-- Choose the incorrect segment --</option>
+                <option value="A">A: Neha has been</option>
+                <option value="B">B: practising English composition</option>
+                <option value="C">C: since three months</option>
+                <option value="D">D: in the writing lab</option>
+              </select>
+              <p class="question-feedback" hidden></p>
+            </div>
+          </fieldset>
+
+          <!-- Part C: Multiple-Choice Questions -->
+          <fieldset class="exercise-group">
+            <legend>Part C: Multiple-Choice Grammar Questions</legend>
+            <p class="group-instructions">Select the single best answer for each question.</p>
+
+            <div class="question-block" data-question-id="mcq1">
+              <p class="question-prompt">8. Which sentence is written in the <strong>passive voice</strong>?</p>
+              <div class="radio-options">
+                <label><input type="radio" name="mcq1" value="a"> The students arranged the reference books neatly.</label>
+                <label><input type="radio" name="mcq1" value="b"> The reference books were arranged neatly by the students.</label>
+                <label><input type="radio" name="mcq1" value="c"> The students will arrange the reference books tomorrow.</label>
+                <label><input type="radio" name="mcq1" value="d"> Everyone appreciates a well-organized library shelf.</label>
+              </div>
+              <p class="question-feedback" hidden></p>
+            </div>
+
+            <div class="question-block" data-question-id="mcq2">
+              <p class="question-prompt">9. In the sentence &ldquo;The lecturer gave a <strong>concise</strong> explanation,&rdquo; what part of speech is <em>concise</em>?</p>
+              <div class="radio-options">
+                <label><input type="radio" name="mcq2" value="a"> Adverb</label>
+                <label><input type="radio" name="mcq2" value="b"> Noun</label>
+                <label><input type="radio" name="mcq2" value="c"> Adjective</label>
+                <label><input type="radio" name="mcq2" value="d"> Preposition</label>
+              </div>
+              <p class="question-feedback" hidden></p>
+            </div>
+
+            <div class="question-block" data-question-id="mcq3">
+              <p class="question-prompt">10. Choose the correct indirect speech form of: <em>Amit said, &ldquo;I finished the draft yesterday.&rdquo;</em></p>
+              <div class="radio-options">
+                <label><input type="radio" name="mcq3" value="a"> Amit said that he had finished the draft the previous day.</label>
+                <label><input type="radio" name="mcq3" value="b"> Amit said that he finishes the draft yesterday.</label>
+                <label><input type="radio" name="mcq3" value="c"> Amit told that I finished the draft the previous day.</label>
+                <label><input type="radio" name="mcq3" value="d"> Amit asked whether he finished the draft yesterday.</label>
+              </div>
+              <p class="question-feedback" hidden></p>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit Answers</button>
+            <button type="button" id="reset-practice-btn" class="btn btn-outline">Reset Exercises</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <p class="footer-brand">The Grammar Folio</p>
+        <p class="footer-desc">
+          An academic English grammar learning resource built with semantic HTML5, responsive CSS3, vanilla JavaScript, and structured XML.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Grammar Lessons</a></li>
+          <li><a href="examples.html">Examples &amp; Tables</a></li>
+          <li><a href="practice.html">Practice Exercises</a></li>
+          <li><a href="quiz.html">Interactive Quiz</a></li>
+          <li><a href="about.html">About &amp; Resources</a></li>
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <h3>Academic Info</h3>
+        <p><strong>Sanchay Verma</strong> &middot; B.Tech (CSBS), Year I</p>
+        <p>Centre for Computer Science &amp; Technology</p>
+        <p>Madhav Institute of Technology &amp; Science (MITS), Gwalior</p>
+        <p>Deemed University (Est. 1957) &middot; NAAC A++ &middot; Web Technology Assignment</p>
+        <p><a href="https://www.mitsgwalior.in" target="_blank" rel="noopener noreferrer">mitsgwalior.in</a> &middot; <a href="about.html#feedback-section">Send Feedback</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

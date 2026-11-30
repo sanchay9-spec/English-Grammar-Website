@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Side-by-side correct and incorrect English grammar comparisons, tense illustrations, confused words, punctuation, and voice transformation tables.">
+  <title>Grammar Examples | The Grammar Folio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/editorial-emblem.svg" alt="The Grammar Folio emblem" width="32" height="32">
+        <span class="brand-text">
+          <span class="brand-title">The Grammar Folio</span>
+          <span class="brand-subtitle">English Workbook &amp; Reference</span>
+        </span>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="examples.html" class="active" aria-current="page">Examples</a></li>
+          <li><a href="practice.html">Practice</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Applied Usage &middot; Contrast Lab</p>
+        <h1>Grammar Examples &amp; Comparisons</h1>
+        <p class="page-lead">
+          Seeing a rule beside a common error makes the difference memorable. Use the interactive controls below to switch between incorrect and corrected sentences or reveal explanations.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Correct vs Incorrect Comparisons -->
+    <section class="section-band">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Interactive Comparison</p>
+          <h2>Correct vs. Incorrect Sentences</h2>
+          <p class="section-intro">Toggle each sentence between its common flawed draft and its grammatically accurate revision.</p>
+        </div>
+
+        <div class="comparison-list">
+          <article class="comparison-item" data-state="incorrect"
+            data-incorrect="Neither the captain nor the players was ready for the match."
+            data-correct="Neither the captain nor the players were ready for the match.">
+            <div class="comparison-meta">
+              <span class="topic-tag">Subject-Verb Agreement</span>
+              <span class="sentence-badge badge-incorrect">Incorrect Draft</span>
+            </div>
+            <p class="comparison-sentence">Neither the captain nor the players was ready for the match.</p>
+            <div class="comparison-actions">
+              <button type="button" class="btn btn-small btn-secondary toggle-sentence-btn">Switch to Correct Version</button>
+              <button type="button" class="btn btn-small btn-outline toggle-explanation-btn" aria-expanded="false">Show Explanation</button>
+            </div>
+            <p class="comparison-explanation" hidden>
+              With <em>neither &hellip; nor</em>, the verb agrees with the subject closest to it. Since <em>players</em> is plural, use <em>were</em> instead of <em>was</em>.
+            </p>
+          </article>
+
+          <article class="comparison-item" data-state="incorrect"
+            data-incorrect="She is waiting at the library since two hours."
+            data-correct="She has been waiting at the library for two hours.">
+            <div class="comparison-meta">
+              <span class="topic-tag">Tenses &amp; Prepositions</span>
+              <span class="sentence-badge badge-incorrect">Incorrect Draft</span>
+            </div>
+            <p class="comparison-sentence">She is waiting at the library since two hours.</p>
+            <div class="comparison-actions">
+              <button type="button" class="btn btn-small btn-secondary toggle-sentence-btn">Switch to Correct Version</button>
+              <button type="button" class="btn btn-small btn-outline toggle-explanation-btn" aria-expanded="false">Show Explanation</button>
+            </div>
+            <p class="comparison-explanation" hidden>
+              Use Present Perfect Continuous (<em>has been waiting</em>) for an action that started in the past and continues now, and use <em>for</em> (not <em>since</em>) with durations like <em>two hours</em>.
+            </p>
+          </article>
+
+          <article class="comparison-item" data-state="incorrect"
+            data-incorrect="He is an European scholar who works at an university."
+            data-correct="He is a European scholar who works at a university.">
+            <div class="comparison-meta">
+              <span class="topic-tag">Articles</span>
+              <span class="sentence-badge badge-incorrect">Incorrect Draft</span>
+            </div>
+            <p class="comparison-sentence">He is an European scholar who works at an university.</p>
+            <div class="comparison-actions">
+              <button type="button" class="btn btn-small btn-secondary toggle-sentence-btn">Switch to Correct Version</button>
+              <button type="button" class="btn btn-small btn-outline toggle-explanation-btn" aria-expanded="false">Show Explanation</button>
+            </div>
+            <p class="comparison-explanation" hidden>
+              Both <em>European</em> and <em>university</em> begin with a consonant &ldquo;yoo&rdquo; sound, so they take the article <em>a</em>, not <em>an</em>.
+            </p>
+          </article>
+
+          <article class="comparison-item" data-state="incorrect"
+            data-incorrect="The feedback was shared between you and I."
+            data-correct="The feedback was shared between you and me.">
+            <div class="comparison-meta">
+              <span class="topic-tag">Pronouns &amp; Prepositions</span>
+              <span class="sentence-badge badge-incorrect">Incorrect Draft</span>
+            </div>
+            <p class="comparison-sentence">The feedback was shared between you and I.</p>
+            <div class="comparison-actions">
+              <button type="button" class="btn btn-small btn-secondary toggle-sentence-btn">Switch to Correct Version</button>
+              <button type="button" class="btn btn-small btn-outline toggle-explanation-btn" aria-expanded="false">Show Explanation</button>
+            </div>
+            <p class="comparison-explanation" hidden>
+              <em>Between</em> is a preposition, so pronouns following it must be in the object case (<em>me</em>, not <em>I</em>).
+            </p>
+          </article>
+
+          <article class="comparison-item" data-state="incorrect"
+            data-incorrect="Walking into the hall, the bright chandelier caught her eye."
+            data-correct="Walking into the hall, she noticed the bright chandelier.">
+            <div class="comparison-meta">
+              <span class="topic-tag">Modifiers</span>
+              <span class="sentence-badge badge-incorrect">Incorrect Draft</span>
+            </div>
+            <p class="comparison-sentence">Walking into the hall, the bright chandelier caught her eye.</p>
+            <div class="comparison-actions">
+              <button type="button" class="btn btn-small btn-secondary toggle-sentence-btn">Switch to Correct Version</button>
+              <button type="button" class="btn btn-small btn-outline toggle-explanation-btn" aria-expanded="false">Show Explanation</button>
+            </div>
+            <p class="comparison-explanation" hidden>
+              In the first draft, &ldquo;Walking into the hall&rdquo; grammatically modifies &ldquo;the bright chandelier&rdquo; (a dangling modifier). Place the actual walker (<em>she</em>) immediately after the comma.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grammar Transformations HTML Table -->
+    <section class="section-band section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Structural Reference</p>
+          <h2>Active &amp; Passive Voice Transformations</h2>
+          <p class="section-intro">Observe how the verb phrase changes across tenses while keeping the core meaning intact.</p>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="editorial-table">
+            <caption>Table 1: Converting Active Sentences to Passive Voice Across Tenses</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tense</th>
+                <th scope="col">Active Voice (Subject Acts)</th>
+                <th scope="col">Passive Voice (Subject Receives)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Simple Present</td>
+                <td>The editor reviews every draft.</td>
+                <td>Every draft <strong>is reviewed</strong> by the editor.</td>
+              </tr>
+              <tr>
+                <td>Present Continuous</td>
+                <td>The students are preparing the chart.</td>
+                <td>The chart <strong>is being prepared</strong> by the students.</td>
+              </tr>
+              <tr>
+                <td>Simple Past</td>
+                <td>Arjun wrote a clear summary.</td>
+                <td>A clear summary <strong>was written</strong> by Arjun.</td>
+              </tr>
+              <tr>
+                <td>Present Perfect</td>
+                <td>The faculty has approved the syllabus.</td>
+                <td>The syllabus <strong>has been approved</strong> by the faculty.</td>
+              </tr>
+              <tr>
+                <td>Simple Future</td>
+                <td>Our team will present the prototype.</td>
+                <td>The prototype <strong>will be presented</strong> by our team.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tenses & Parts of Speech Examples -->
+    <section class="section-band">
+      <div class="container split-editorial">
+        <div>
+          <p class="section-kicker">Verb Timeline</p>
+          <h2>Examples of Different Tenses</h2>
+          <ul class="ruled-list">
+            <li><strong>Simple Present:</strong> Good writers revise their sentences patiently.</li>
+            <li><strong>Present Continuous:</strong> We are reviewing the grammar workbook this afternoon.</li>
+            <li><strong>Present Perfect:</strong> She has read three chapters since Monday.</li>
+            <li><strong>Simple Past:</strong> The lecturer explained subject-verb agreement yesterday.</li>
+            <li><strong>Past Perfect:</strong> Before the bell rang, everyone had finished the worksheet.</li>
+            <li><strong>Future Simple:</strong> Consistent practice will sharpen your writing style.</li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="section-kicker">Word Roles</p>
+          <h2>Parts of Speech in Action</h2>
+          <ul class="ruled-list">
+            <li><strong>Noun:</strong> <em>Curiosity</em> drives every meaningful inquiry.</li>
+            <li><strong>Pronoun:</strong> <em>They</em> shared their notes before the seminar.</li>
+            <li><strong>Verb:</strong> Clear examples <em>illuminate</em> abstract rules.</li>
+            <li><strong>Adjective:</strong> A <em>concise</em> sentence leaves no room for confusion.</li>
+            <li><strong>Adverb:</strong> The speaker answered every question <em>calmly</em>.</li>
+            <li><strong>Preposition &amp; Conjunction:</strong> Put the folio <em>on</em> the desk <em>and</em> open page twelve.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commonly Confused Words & Punctuation -->
+    <section class="section-band section-tinted">
+      <div class="container split-editorial">
+        <div>
+          <p class="section-kicker">Word Choice</p>
+          <h2>Commonly Confused Words</h2>
+          <dl class="glossary-pairs">
+            <dt>Affect vs. Effect</dt>
+            <dd><strong>Affect</strong> is usually a verb (<em>Lack of sleep can affect focus</em>). <strong>Effect</strong> is usually a noun (<em>The new rule had a positive effect</em>).</dd>
+
+            <dt>Its vs. It&rsquo;s</dt>
+            <dd><strong>Its</strong> shows possession (<em>The book lost its cover</em>). <strong>It&rsquo;s</strong> is a contraction of <em>it is</em> or <em>it has</em> (<em>It&rsquo;s helpful to proofread</em>).</dd>
+
+            <dt>Fewer vs. Less</dt>
+            <dd>Use <strong>fewer</strong> with countable items (<em>fewer mistakes</em>) and <strong>less</strong> with uncountable quantities (<em>less confusion</em>).</dd>
+
+            <dt>Their / There / They&rsquo;re</dt>
+            <dd><em>Their</em> shows ownership, <em>there</em> indicates a place, and <em>they&rsquo;re</em> means <em>they are</em>.</dd>
+          </dl>
+        </div>
+
+        <div>
+          <p class="section-kicker">Mechanics</p>
+          <h2>Punctuation Examples</h2>
+          <ul class="ruled-list">
+            <li>
+              <strong>Semicolon for closely linked clauses:</strong>
+              <span>&ldquo;The rough draft was energetic; the final draft was precise.&rdquo;</span>
+            </li>
+            <li>
+              <strong>Colon to introduce a list:</strong>
+              <span>&ldquo;Bring three items to class: a pen, a notebook, and your outline.&rdquo;</span>
+            </li>
+            <li>
+              <strong>Comma after an introductory clause:</strong>
+              <span>&ldquo;When the seminar ended, students lingered to ask questions.&rdquo;</span>
+            </li>
+            <li>
+              <strong>Apostrophe for singular possession:</strong>
+              <span>&ldquo;The student&rsquo;s essay earned full marks for clarity.&rdquo;</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <p class="footer-brand">The Grammar Folio</p>
+        <p class="footer-desc">
+          An academic English grammar learning resource built with semantic HTML5, responsive CSS3, vanilla JavaScript, and structured XML.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Grammar Lessons</a></li>
+          <li><a href="examples.html">Examples &amp; Tables</a></li>
+          <li><a href="practice.html">Practice Exercises</a></li>
+          <li><a href="quiz.html">Interactive Quiz</a></li>
+          <li><a href="about.html">About &amp; Resources</a></li>
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <h3>Academic Info</h3>
+        <p><strong>Sanchay Verma</strong> &middot; B.Tech (CSBS), Year I</p>
+        <p>Centre for Computer Science &amp; Technology</p>
+        <p>Madhav Institute of Technology &amp; Science (MITS), Gwalior</p>
+        <p>Deemed University (Est. 1957) &middot; NAAC A++ &middot; Web Technology Assignment</p>
+        <p><a href="https://www.mitsgwalior.in" target="_blank" rel="noopener noreferrer">mitsgwalior.in</a> &middot; <a href="about.html#feedback-section">Send Feedback</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

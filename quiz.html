@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Take a 10-question interactive English grammar quiz with automatic JavaScript grading, answer explanations, and score feedback.">
+  <title>Interactive Quiz | The Grammar Folio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/editorial-emblem.svg" alt="The Grammar Folio emblem" width="32" height="32">
+        <span class="brand-text">
+          <span class="brand-title">The Grammar Folio</span>
+          <span class="brand-subtitle">English Workbook &amp; Reference</span>
+        </span>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="examples.html">Examples</a></li>
+          <li><a href="practice.html">Practice</a></li>
+          <li><a href="quiz.html" class="active" aria-current="page">Quiz</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Assessment &middot; 10 Questions</p>
+        <h1>Interactive Grammar Quiz</h1>
+        <p class="page-lead">
+          Test your understanding across all seven grammar units. Answer every question below and submit to view your score, performance feedback, and detailed answer key.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="container narrow-container">
+        <div id="quiz-validation-msg" class="status-banner status-error" role="alert" hidden></div>
+
+        <div id="quiz-result-box" class="result-panel" role="region" aria-live="polite" hidden>
+          <h2>Assessment Summary</h2>
+          <p id="quiz-score-display" class="score-highlight"></p>
+          <p id="quiz-performance-msg"></p>
+        </div>
+
+        <form id="quiz-form" class="workbook-form" novalidate>
+          <!-- Q1 -->
+          <div class="quiz-question" data-question="q1">
+            <p class="question-prompt"><span class="q-num">01.</span> Which word acts as an <strong>adverb</strong> in the sentence: &ldquo;The student answered the difficult question thoughtfully&rdquo;?</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q1" value="a"> student</label>
+              <label><input type="radio" name="q1" value="b"> difficult</label>
+              <label><input type="radio" name="q1" value="c"> answered</label>
+              <label><input type="radio" name="q1" value="d"> thoughtfully</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="quiz-question" data-question="q2">
+            <p class="question-prompt"><span class="q-num">02.</span> Choose the correct article: &ldquo;Dr. Rao gave _____ inspiring lecture at _____ European summit.&rdquo;</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q2" value="a"> a / an</label>
+              <label><input type="radio" name="q2" value="b"> an / a</label>
+              <label><input type="radio" name="q2" value="c"> an / an</label>
+              <label><input type="radio" name="q2" value="d"> the / an</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="quiz-question" data-question="q3">
+            <p class="question-prompt"><span class="q-num">03.</span> Complete the sentence with the right verb: &ldquo;The collection of rare manuscripts _____ kept in a climate-controlled vault.&rdquo;</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q3" value="a"> are</label>
+              <label><input type="radio" name="q3" value="b"> were</label>
+              <label><input type="radio" name="q3" value="c"> is</label>
+              <label><input type="radio" name="q3" value="d"> have been</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="quiz-question" data-question="q4">
+            <p class="question-prompt"><span class="q-num">04.</span> Which tense correctly completes this sentence? &ldquo;By next Friday, the class _____ all seven grammar units.&rdquo;</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q4" value="a"> will have completed</label>
+              <label><input type="radio" name="q4" value="b"> completes</label>
+              <label><input type="radio" name="q4" value="c"> was completing</label>
+              <label><input type="radio" name="q4" value="d"> has completing</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="quiz-question" data-question="q5">
+            <p class="question-prompt"><span class="q-num">05.</span> Select the sentence that uses prepositions correctly:</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q5" value="a"> The committee divided the grant between the four departments.</label>
+              <label><input type="radio" name="q5" value="b"> We will discuss about the grammar project in Monday.</label>
+              <label><input type="radio" name="q5" value="c"> The workshop begins at 10:00 a.m. on Wednesday in Seminar Room 2.</label>
+              <label><input type="radio" name="q5" value="d"> She has lived in Pune since five years.</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="quiz-question" data-question="q6">
+            <p class="question-prompt"><span class="q-num">06.</span> Convert to passive voice: &ldquo;The editor is checking the final proofs.&rdquo;</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q6" value="a"> The final proofs were checked by the editor.</label>
+              <label><input type="radio" name="q6" value="b"> The final proofs are being checked by the editor.</label>
+              <label><input type="radio" name="q6" value="c"> The final proofs have been checked by the editor.</label>
+              <label><input type="radio" name="q6" value="d"> The editor was checking the final proofs.</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q7 -->
+          <div class="quiz-question" data-question="q7">
+            <p class="question-prompt"><span class="q-num">07.</span> Convert to indirect speech: &ldquo;Riya asked me, &lsquo;Where did you place the notebook?&rsquo;&rdquo;</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q7" value="a"> Riya asked me where did I place the notebook.</label>
+              <label><input type="radio" name="q7" value="b"> Riya asked me where I had placed the notebook.</label>
+              <label><input type="radio" name="q7" value="c"> Riya told me where had I placed the notebook.</label>
+              <label><input type="radio" name="q7" value="d"> Riya asked me where I place the notebook.</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q8 -->
+          <div class="quiz-question" data-question="q8">
+            <p class="question-prompt"><span class="q-num">08.</span> Choose the sentence that uses <strong>affect</strong> and <strong>effect</strong> accurately:</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q8" value="a"> Daily reading will positively effect your vocabulary.</label>
+              <label><input type="radio" name="q8" value="b"> The calm tone had a soothing affect on the audience.</label>
+              <label><input type="radio" name="q8" value="c"> Consistent revision can affect your writing in a lasting way.</label>
+              <label><input type="radio" name="q8" value="d"> Nobody expected the rule to have such a sudden affect.</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q9 -->
+          <div class="quiz-question" data-question="q9">
+            <p class="question-prompt"><span class="q-num">09.</span> Identify the correct sentence with an indefinite pronoun:</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q9" value="a"> Everyone in the auditorium were listening intently.</label>
+              <label><input type="radio" name="q9" value="b"> Neither of the explanations make complete sense.</label>
+              <label><input type="radio" name="q9" value="c"> Everybody needs to bring their own pen, and each have a seat.</label>
+              <label><input type="radio" name="q9" value="d"> Each of the chapters ends with a concise summary.</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <!-- Q10 -->
+          <div class="quiz-question" data-question="q10">
+            <p class="question-prompt"><span class="q-num">10.</span> Which option demonstrates correct punctuation?</p>
+            <div class="radio-options">
+              <label><input type="radio" name="q10" value="a"> The essay was concise; its argument was persuasive.</label>
+              <label><input type="radio" name="q10" value="b"> The essay was concise, it&rsquo;s argument was persuasive.</label>
+              <label><input type="radio" name="q10" value="c"> The essay was concise: and its argument was persuasive.</label>
+              <label><input type="radio" name="q10" value="d"> Its clear that the essay lost it&rsquo;s momentum.</label>
+            </div>
+            <div class="quiz-answer-review" hidden></div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit Quiz</button>
+            <button type="button" id="restart-quiz-btn" class="btn btn-outline">Restart Quiz</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <p class="footer-brand">The Grammar Folio</p>
+        <p class="footer-desc">
+          An academic English grammar learning resource built with semantic HTML5, responsive CSS3, vanilla JavaScript, and structured XML.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Grammar Lessons</a></li>
+          <li><a href="examples.html">Examples &amp; Tables</a></li>
+          <li><a href="practice.html">Practice Exercises</a></li>
+          <li><a href="quiz.html">Interactive Quiz</a></li>
+          <li><a href="about.html">About &amp; Resources</a></li>
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <h3>Academic Info</h3>
+        <p><strong>Sanchay Verma</strong> &middot; B.Tech (CSBS), Year I</p>
+        <p>Centre for Computer Science &amp; Technology</p>
+        <p>Madhav Institute of Technology &amp; Science (MITS), Gwalior</p>
+        <p>Deemed University (Est. 1957) &middot; NAAC A++ &middot; Web Technology Assignment</p>
+        <p><a href="https://www.mitsgwalior.in" target="_blank" rel="noopener noreferrer">mitsgwalior.in</a> &middot; <a href="about.html#feedback-section">Send Feedback</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
