@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grammarGuide title="The Wordsmith's Grammar Reference" level="Foundation">
+  <topic id="parts-of-speech" category="Foundations" difficulty="Beginner">
+    <title>Parts of Speech</title>
+    <definition>The eight functional categories that explain how words behave within a sentence: nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions, and interjections.</definition>
+    <rules>
+      <rule>A word's part of speech depends on how it is used in the sentence, not just the word itself.</rule>
+      <rule>Adjectives modify nouns and pronouns, whereas adverbs modify verbs, adjectives, or other adverbs.</rule>
+      <rule>Conjunctions join words, phrases, or clauses to show logical relationships.</rule>
+    </rules>
+    <examples>
+      <example status="correct">She runs (verb) every morning to clear her mind.</example>
+      <example status="correct">That morning run (noun) helped her think clearly (adverb).</example>
+    </examples>
+  </topic>
+
+  <topic id="tenses" category="Verb Forms" difficulty="Beginner">
+    <title>Tenses</title>
+    <definition>Verb forms that indicate the time of an action or state (past, present, or future) and whether it is simple, continuous, perfect, or perfect continuous.</definition>
+    <rules>
+      <rule>Use Simple Present for habits, routines, and general truths.</rule>
+      <rule>Use Present Perfect (has/have + past participle) for past actions with a present connection or unspecified time.</rule>
+      <rule>Keep verb tenses consistent within a paragraph unless the time frame genuinely shifts.</rule>
+    </rules>
+    <examples>
+      <example status="correct">Water boils at 100 degrees Celsius.</example>
+      <example status="correct">I have completed three practice exercises today.</example>
+    </examples>
+  </topic>
+
+  <topic id="articles" category="Determiners" difficulty="Beginner">
+    <title>Articles</title>
+    <definition>Short determiners (a, an, the) placed before nouns to show whether a noun is general or specific.</definition>
+    <rules>
+      <rule>Use "a" before consonant sounds and "an" before vowel sounds, based on pronunciation rather than spelling.</rule>
+      <rule>Use "the" when both the speaker and listener know the specific item being referred to.</rule>
+      <rule>Omit articles before plural or uncountable nouns when speaking in general.</rule>
+    </rules>
+    <examples>
+      <example status="correct">He waited an hour outside the university library.</example>
+      <example status="correct">Honesty is essential in academic writing.</example>
+    </examples>
+  </topic>
+
+  <topic id="prepositions" category="Connectors" difficulty="Intermediate">
+    <title>Prepositions</title>
+    <definition>Words placed before nouns or pronouns to show relationships of time, place, direction, or cause.</definition>
+    <rules>
+      <rule>Use "at" for exact times and specific points, "on" for days and surfaces, and "in" for months, years, and enclosed spaces.</rule>
+      <rule>Use "between" for two distinct items and "among" for three or more items viewed as a group.</rule>
+      <rule>Always follow a preposition with the object form of a pronoun (me, him, her, us, them).</rule>
+    </rules>
+    <examples>
+      <example status="correct">The seminar begins at 9:30 a.m. on Monday in Hall B.</example>
+      <example status="correct">The notes were shared between Maya and me.</example>
+    </examples>
+  </topic>
+
+  <topic id="subject-verb-agreement" category="Sentence Structure" difficulty="Intermediate">
+    <title>Subject-Verb Agreement</title>
+    <definition>The rule requiring the verb in a clause to match its grammatical subject in number (singular or plural) and person.</definition>
+    <rules>
+      <rule>Ignore prepositional phrases between the subject and verb when deciding whether the verb is singular or plural.</rule>
+      <rule>Indefinite pronouns such as everyone, each, neither, and somebody take singular verbs.</rule>
+      <rule>When subjects are joined by "either/or" or "neither/nor", the verb agrees with the subject closest to it.</rule>
+    </rules>
+    <examples>
+      <example status="correct">The box of fountain pens sits on the wooden desk.</example>
+      <example status="correct">Neither the tutor nor the students were late for the workshop.</example>
+    </examples>
+  </topic>
+
+  <topic id="active-passive-voice" category="Voice &amp; Style" difficulty="Intermediate">
+    <title>Active and Passive Voice</title>
+    <definition>Sentence voice indicates whether the subject performs the action (active) or receives the action (passive).</definition>
+    <rules>
+      <rule>Active voice follows Subject + Verb + Object and is usually clearer and more direct.</rule>
+      <rule>Passive voice uses a form of "be" + past participle and shifts focus to the action or recipient.</rule>
+      <rule>Only transitive verbs (verbs that take a direct object) can be converted into passive voice.</rule>
+    </rules>
+    <examples>
+      <example status="correct">Active: The editorial board reviewed twelve essays.</example>
+      <example status="correct">Passive: Twelve essays were reviewed by the editorial board.</example>
+    </examples>
+  </topic>
+
+  <topic id="direct-indirect-speech" category="Reporting" difficulty="Intermediate">
+    <title>Direct and Indirect Speech</title>
+    <definition>Direct speech quotes a speaker's exact words inside quotation marks, while indirect speech reports the meaning without quotation marks.</definition>
+    <rules>
+      <rule>When the reporting verb is in the past tense (said, told), shift present tenses one step back into the past.</rule>
+      <rule>Adjust pronouns and time/place expressions (such as today to that day, here to there) to fit the reporter's viewpoint.</rule>
+      <rule>Universal truths and habitual facts usually remain in the simple present tense even in indirect speech.</rule>
+    </rules>
+    <examples>
+      <example status="correct">Direct: Rohan said, "I am revising my notes today."</example>
+      <example status="correct">Indirect: Rohan said that he was revising his notes that day.</example>
+    </examples>
+  </topic>
+</grammarGuide>
